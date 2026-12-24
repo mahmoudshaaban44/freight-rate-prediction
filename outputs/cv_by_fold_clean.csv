@@ -1,0 +1,16 @@
+,,MAE,RMSE,MAPE%,bias%
+Baseline: median $/mile,2025-05 +2m,148.87,198.53,6.09,-5.92
+LightGBM + quote_signal,2025-05 +2m,54.79,87.54,2.25,-1.45
+"LightGBM, no quote_signal",2025-05 +2m,55.81,81.88,2.32,-1.6
+Structural,2025-05 +2m,41.55,63.74,1.67,-0.4
+Structural + residual GBM,2025-05 +2m,39.21,57.66,1.62,-0.4
+Baseline: median $/mile,2025-07 +2m,84.12,116.53,3.77,-0.78
+LightGBM + quote_signal,2025-07 +2m,59.69,89.5,2.69,-0.26
+"LightGBM, no quote_signal",2025-07 +2m,50.4,72.79,2.17,1.47
+Structural,2025-07 +2m,46.01,67.87,1.93,1.26
+Structural + residual GBM,2025-07 +2m,44.46,64.52,1.89,1.25
+Baseline: median $/mile,2025-09 +2m,80.59,109.74,3.66,-0.96
+LightGBM + quote_signal,2025-09 +2m,48.37,70.51,2.03,-1.48
+"LightGBM, no quote_signal",2025-09 +2m,45.75,66.07,2.0,-1.29
+Structural,2025-09 +2m,40.56,59.09,1.75,-0.63
+Structural + residual GBM,2025-09 +2m,38.91,55.3,1.71,-0.63

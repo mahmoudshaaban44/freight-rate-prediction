@@ -1,0 +1,6 @@
+,MAE,RMSE,MAPE%,bias%
+Baseline: median $/mile,104.71,147.49,4.51,-2.57
+LightGBM + quote_signal,54.32,83.02,2.32,-1.06
+"LightGBM, no quote_signal",50.69,73.92,2.17,-0.47
+Structural,42.72,63.69,1.79,0.08
+Structural + residual GBM,40.87,59.31,1.74,0.08
